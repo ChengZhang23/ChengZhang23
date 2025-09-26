@@ -1,0 +1,14 @@
+# API keys and configs
+.env
+config.json
+config.ini
+
+# Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE files
+.vscode/
+.idea/
